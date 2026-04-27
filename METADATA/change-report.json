@@ -1,0 +1,67 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "ebtables",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "2.0.11-1",
+        "old": "2.0.11-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "ebtables",
+        "old": "ebtables"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "2.0.11",
+        "old": "2.0.11"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 5,
+      "old_total": 5,
+      "removed": [],
+      "unchanged": [
+        "ebtables-2.0.11.tar.gz",
+        "ebtables-config",
+        "ebtables-helper",
+        "ebtables-legacy-save",
+        "ebtables.service"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "42ba85453c1be52664e4cad91f9455f8b1640335bbfc2446fe8660225c4b5818",
+      "exists_in_core": true,
+      "new_sha256": "42ba85453c1be52664e4cad91f9455f8b1640335bbfc2446fe8660225c4b5818",
+      "old_lock_sha256": "42ba85453c1be52664e4cad91f9455f8b1640335bbfc2446fe8660225c4b5818"
+    },
+    "spec_file": "ebtables.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "ebtables",
+  "run_id": "20260427T175349Z"
+}

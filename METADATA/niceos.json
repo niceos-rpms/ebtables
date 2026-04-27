@@ -1,0 +1,152 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:ebtables:ebtables:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "gcc",
+      "libtool",
+      "make",
+      "systemd"
+    ],
+    "Obsoletes": [
+      "ebtables-compat < 2.0.10-39"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/ebtables@2.0.11-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "327e72d653e42d5376f534df97aef90b119e400f5ee60196ea4698a0201c0cb4",
+  "metadata_format": 2,
+  "package_dir": "ebtables",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/ebtables.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "ebtables-2.0.11.tar.gz",
+        "gost12": "db1a1ec86670ec1416d43b6564bb919fab1ad9fdefc1fcb1fb32fb42d8877385",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "ebtables-2.0.11.tar.gz",
+        "remote_url": "https://ftp.netfilter.org/pub/ebtables/ebtables-2.0.11.tar.gz",
+        "sha256": "b71f654784a726329f88b412ef7b96b4e5d786ed2bd28193ed7b4c0d677dfd2a",
+        "size": 428411,
+        "token": "https://ftp.netfilter.org/pub/ebtables/ebtables-2.0.11.tar.gz",
+        "wanted": "ebtables-2.0.11.tar.gz"
+      },
+      {
+        "dst_name": "ebtables-legacy-save",
+        "gost12": "4d67725e3ae831b0b8a7a01f0c8e96c59433038c57f0aec66fe27bafaaf14138",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "ebtables-legacy-save",
+        "remote_url": "https://src.fedoraproject.org/rpms/ebtables/raw/rawhide/f/ebtables-legacy-save",
+        "sha256": "d78ae83beea288f7e53472aa87c55e9ab3d7463467f1737d7b2994e90437471d",
+        "size": 851,
+        "token": "https://src.fedoraproject.org/rpms/ebtables/raw/rawhide/f/ebtables-legacy-save",
+        "wanted": "ebtables-legacy-save"
+      },
+      {
+        "dst_name": "ebtables-helper",
+        "gost12": "cffc525f7bf8ecae2f78d81ab471911785d329916609894544cde3ace6e5e96d",
+        "index": 2,
+        "kind": "Source",
+        "pool_path": "ebtables-helper",
+        "remote_url": "https://src.fedoraproject.org/rpms/ebtables/raw/rawhide/f/ebtables-helper",
+        "sha256": "a2fbefc72e953235a40ba90e2094156e1fc21ef27992c7a5f507e3354bf5132b",
+        "size": 1955,
+        "token": "https://src.fedoraproject.org/rpms/ebtables/raw/rawhide/f/ebtables-helper",
+        "wanted": "ebtables-helper"
+      },
+      {
+        "dst_name": "ebtables.service",
+        "gost12": "4d22158c222799ff81127257f28623645ab96e856617a1d0475bbe23a0650108",
+        "index": 3,
+        "kind": "Source",
+        "pool_path": "ebtables.service",
+        "remote_url": "https://src.fedoraproject.org/rpms/ebtables/raw/rawhide/f/ebtables.service",
+        "sha256": "1caf0e67245d6e6fef29de28e525ca51fe375738e8b93cabbafaf6a8fcf608d8",
+        "size": 222,
+        "token": "https://src.fedoraproject.org/rpms/ebtables/raw/rawhide/f/ebtables.service",
+        "wanted": "ebtables.service"
+      },
+      {
+        "dst_name": "ebtables-config",
+        "gost12": "0ee3a8f4e92db78a600dcc9a5c717873db46a46bf0764aa613fe0802a4c80e9f",
+        "index": 4,
+        "kind": "Source",
+        "pool_path": "ebtables-config",
+        "remote_url": "https://src.fedoraproject.org/rpms/ebtables/raw/rawhide/f/ebtables-config",
+        "sha256": "9ed565e6e58aeb3e537ba088c59eb8fff43812203b6c04dd94c4214c639b9ab9",
+        "size": 417,
+        "token": "https://src.fedoraproject.org/rpms/ebtables/raw/rawhide/f/ebtables-config",
+        "wanted": "ebtables-config"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 5,
+    "total": 5
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.0.11-1",
+    "gost12": "ef3fb7a11bd2c67b40dd12ab09bb841d83651667bbf79dfe571316ca42ae29e8",
+    "license": "GPL-2.0-or-later",
+    "name_tag": "ebtables",
+    "preprocessed_sha256": "ec5026a98568f1bd4d49fc27133f9c77a988bc702ac804034d1cad0565c00875",
+    "release": "1",
+    "sha256": "42ba85453c1be52664e4cad91f9455f8b1640335bbfc2446fe8660225c4b5818",
+    "summary": "Ethernet bridge frame table administration tool",
+    "url": "http://ebtables.sourceforge.net/",
+    "version": "2.0.11"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "ebtables.sourceforge.net",
+      "ftp.netfilter.org",
+      "src.fedoraproject.org"
+    ]
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://ebtables.sourceforge.net/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "ebtables",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "ebtables"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.0.11-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "42ba85453c1be52664e4cad91f9455f8b1640335bbfc2446fe8660225c4b5818"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "327e72d653e42d5376f534df97aef90b119e400f5ee60196ea4698a0201c0cb4"
+        }
+      ],
+      "purl": "pkg:rpm/ebtables@2.0.11-1",
+      "type": "library",
+      "version": "2.0.11-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b71f654784a726329f88b412ef7b96b4e5d786ed2bd28193ed7b4c0d677dfd2a"
+        }
+      ],
+      "name": "ebtables-2.0.11.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://ftp.netfilter.org/pub/ebtables/ebtables-2.0.11.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "ebtables-2.0.11.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d78ae83beea288f7e53472aa87c55e9ab3d7463467f1737d7b2994e90437471d"
+        }
+      ],
+      "name": "ebtables-legacy-save",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/ebtables/raw/rawhide/f/ebtables-legacy-save"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "ebtables-legacy-save"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a2fbefc72e953235a40ba90e2094156e1fc21ef27992c7a5f507e3354bf5132b"
+        }
+      ],
+      "name": "ebtables-helper",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/ebtables/raw/rawhide/f/ebtables-helper"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "ebtables-helper"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1caf0e67245d6e6fef29de28e525ca51fe375738e8b93cabbafaf6a8fcf608d8"
+        }
+      ],
+      "name": "ebtables.service",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "3"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/ebtables/raw/rawhide/f/ebtables.service"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "ebtables.service"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9ed565e6e58aeb3e537ba088c59eb8fff43812203b6c04dd94c4214c639b9ab9"
+        }
+      ],
+      "name": "ebtables-config",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "4"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/ebtables/raw/rawhide/f/ebtables-config"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "ebtables-config"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://ebtables.sourceforge.net/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "ebtables",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "ebtables"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.0.11-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "42ba85453c1be52664e4cad91f9455f8b1640335bbfc2446fe8660225c4b5818"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "327e72d653e42d5376f534df97aef90b119e400f5ee60196ea4698a0201c0cb4"
+        }
+      ],
+      "purl": "pkg:rpm/ebtables@2.0.11-1",
+      "type": "library",
+      "version": "2.0.11-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
